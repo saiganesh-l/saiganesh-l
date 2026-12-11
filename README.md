@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey, I'm Sai 👋
 
-<!--
-**saiganesh-l/saiganesh-l** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior Software Engineer | Systems Builder | Technology Enthusiast
 
-Here are some ideas to get you started:
+I build scalable software systems and enjoy simplifying complex engineering problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+
+- **Backend:** Java, Spring Boot, Microservices
+- **Frontend:** React, TypeScript, JavaScript
+- **Cloud:** Google Cloud, Kubernetes, Docker
+- **Data:** PostgreSQL, BigQuery, Pub/Sub
+
+## 🚀 Currently Exploring
+
+- AI Agents and Agentic Frameworks
+- Local LLMs and Model Inference
+- AI-powered Developer Tools
+- Distributed Systems & Cloud Architecture
+
+## ⚡ Engineering Philosophy
+
+Make complex systems simple.
+Build with purpose. Never stop learning.
+
+📍 Southern California, USA
